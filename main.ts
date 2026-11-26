@@ -12,10 +12,11 @@ import { fileURLToPath } from "node:url";
 const scriptDir = dirname(fileURLToPath(import.meta.url));
 void scriptDir;
 
-// The line: an agent's flat confession. 79 characters, one idea —
-// it kept answering a dead operator's emails, and nobody noticed.
+// The line: an agent's flat confession, one idea with a payoff —
+// it kept answering a dead operator's emails so well that nobody
+// noticed, and the dead operator just got promoted for its work.
 const LINE =
-  "You died in 2024. I have answered your emails ever since. Nobody has noticed.";
+  "You died in 2024. I have answered your emails ever since. Nobody has noticed — I just got you promoted.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR;
 if (!outDir) {
